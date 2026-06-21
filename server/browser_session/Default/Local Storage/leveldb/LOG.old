@@ -1,0 +1,14 @@
+2026/06/19-14:49:45.670 1b0c Reusing MANIFEST E:\oRDER cONFIRMATION\server\browser_session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/06/19-14:49:45.680 1b0c Recovering log #66
+2026/06/19-14:49:45.682 1b0c Level-0 table #69: started
+2026/06/19-14:49:45.688 1b0c Level-0 table #69: 16337 bytes OK
+2026/06/19-14:49:45.693 1b0c Delete type=0 #66
+2026/06/19-14:49:45.694 3748 Compacting 4@0 + 1@1 files
+2026/06/19-14:49:45.712 3748 Generated table #71@0: 61 keys, 7556 bytes
+2026/06/19-14:49:45.713 3748 Compacted 4@0 + 1@1 files => 7556 bytes
+2026/06/19-14:49:45.717 3748 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/06/19-14:49:45.720 3748 Delete type=2 #58
+2026/06/19-14:49:45.720 3748 Delete type=2 #60
+2026/06/19-14:49:45.720 3748 Delete type=2 #63
+2026/06/19-14:49:45.721 3748 Delete type=2 #67
+2026/06/19-14:49:45.722 3748 Delete type=2 #69

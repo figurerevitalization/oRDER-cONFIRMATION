@@ -1,0 +1,227 @@
+{
+    "templates": [
+        {
+            "id": 1,
+            "name": "[1] Missed Call + Multiple Orders (Same Customer)",
+            "description": "Send when a customer has multiple orders — missed call mention",
+            "dynamic": true,
+            "multiple": true,
+            "placeholders": [
+                {
+                    "key": "name",
+                    "label": "Customer Name",
+                    "example": "Anirban"
+                },
+                {
+                    "key": "order_id",
+                    "label": "All Order IDs",
+                    "example": "#101, #102"
+                },
+                {
+                    "key": "amount",
+                    "label": "Total Amount (all orders)",
+                    "example": "₹4,500"
+                },
+                {
+                    "key": "address",
+                    "label": "Shipping Address",
+                    "example": "791110 Papum Pare AR"
+                },
+                {
+                    "key": "order_date",
+                    "label": "Order Date (Primary)",
+                    "example": "April 08, 2026"
+                }
+            ],
+            "messages": [
+                "📵 Hi *{name}*!\nWe tried calling you but couldn't connect. No worries — we're reaching out via WhatsApp instead.",
+                "We're writing to confirm your recent orders placed on *Karukarjo.in*. Please review the details below 👇",
+                "📋 *Order Summary*\n──────────────────\n👤 Name      : *{name}*\n📦 Orders    : *{order_id}*\n💳 Total       : *{amount}*\n📅 Placed    : {order_date}\n📍 Address  : {address}\n──────────────────",
+                "🧾 *Itemized Breakdown*\n{details_summary}",
+                "🚚 *Estimated Delivery*\nYour orders will arrive by *{delivery_date}* (15 days from order date).",
+                "⚠️ *Action Required*\nPlease check if your shipping address above is correct. If it is perfect, please reply *YES* to confirm & release your dispatch. If any correction is needed, please reply with the correct address.\n\n_Thank you for choosing Karukarjo.in!_ 🙏"
+            ]
+        },
+        {
+            "id": 2,
+            "name": "[2] Direct Order Confirmation (Single Customer)",
+            "description": "Send directly when no phone call was attempted",
+            "dynamic": true,
+            "multiple": false,
+            "placeholders": [
+                {
+                    "key": "name",
+                    "label": "Customer Name",
+                    "example": "Rahul"
+                },
+                {
+                    "key": "order_id",
+                    "label": "Order ID",
+                    "example": "#789456"
+                },
+                {
+                    "key": "amount",
+                    "label": "Order Amount (with ₹)",
+                    "example": "₹1,250"
+                },
+                {
+                    "key": "address",
+                    "label": "Shipping Address",
+                    "example": "791110 Papum Pare AR"
+                },
+                {
+                    "key": "order_date",
+                    "label": "Order Date",
+                    "example": "April 08, 2026"
+                }
+            ],
+            "messages": [
+                "🙏 Hi *{name}*!\nThank you for shopping with *Karukarjo.in* 🛍️",
+                "We are reaching out to confirm your recent order. Please review the details and confirm to proceed.",
+                "📋 *Order Confirmation*\n──────────────────\n👤 Name      : *{name}*\n🆔 Order     : *{order_id}*\n💳 Amount   : *{amount}*\n📅 Date        : {order_date}\n📍 Address  : {address}\n──────────────────",
+                "🚚 *Estimated Delivery*\nYour order will arrive by *{delivery_date}* (15 days from order date).",
+                "✅ *To confirm, simply reply:*\n👉 *YES* — if the shipping address is correct and you want to proceed with dispatch.\n👉 Or reply with your corrected address if any changes are needed.\n\n_Questions? Just reply here. We're happy to help!_\n— *Team Karukarjo.in* 🙏"
+            ]
+        },
+        {
+            "id": 3,
+            "name": "[3] Direct Multiple Orders Confirmation (Same Customer)",
+            "description": "Direct confirmation for multiple orders — no missed call mention",
+            "dynamic": true,
+            "multiple": true,
+            "placeholders": [
+                {
+                    "key": "name",
+                    "label": "Customer Name",
+                    "example": "Anirban"
+                },
+                {
+                    "key": "order_id",
+                    "label": "All Order IDs",
+                    "example": "#101, #102"
+                },
+                {
+                    "key": "amount",
+                    "label": "Total Amount (all orders)",
+                    "example": "₹4,500"
+                },
+                {
+                    "key": "address",
+                    "label": "Shipping Address",
+                    "example": "791110 Papum Pare AR"
+                },
+                {
+                    "key": "order_date",
+                    "label": "Order Date (Primary)",
+                    "example": "April 08, 2026"
+                }
+            ],
+            "messages": [
+                "🙏 Hi *{name}*!\nThank you for your orders on *Karukarjo.in* 🛍️",
+                "We are reaching out to confirm your recent orders. Please review the details and confirm to proceed.",
+                "📋 *Batch Order Summary*\n──────────────────\n👤 Name      : *{name}*\n📦 Orders    : *{order_id}*\n💳 Total       : *{amount}*\n📅 Placed    : {order_date}\n📍 Address  : {address}\n──────────────────",
+                "🧾 *Itemized Breakdown*\n{details_summary}",
+                "🚚 *Estimated Delivery*\nYour orders will arrive by *{delivery_date}* (15 days from order date).",
+                "✅ *To confirm, simply reply:*\n👉 *YES* — if the shipping address is correct and you want to proceed with dispatch.\n👉 Or reply with your corrected address if any changes are needed.\n\n_Questions? Just reply here. We're happy to help!_\n— *Team Karukarjo.in* 🙏"
+            ]
+        },
+        {
+            "id": 4,
+            "name": "[4] Missed Call + Single Order (One Customer)",
+            "description": "Missed call — single order for one customer",
+            "dynamic": true,
+            "multiple": false,
+            "placeholders": [
+                {
+                    "key": "name",
+                    "label": "Customer Name",
+                    "example": "Rahul"
+                },
+                {
+                    "key": "order_id",
+                    "label": "Order ID",
+                    "example": "#1234"
+                },
+                {
+                    "key": "amount",
+                    "label": "Order Amount (with ₹)",
+                    "example": "₹1,250"
+                },
+                {
+                    "key": "address",
+                    "label": "Shipping Address",
+                    "example": "791110 Papum Pare AR"
+                },
+                {
+                    "key": "order_date",
+                    "label": "Order Date",
+                    "example": "April 08, 2026"
+                }
+            ],
+            "messages": [
+                "📵 Hi *{name}*!\nWe tried calling you but couldn't connect. No worries — reaching out on WhatsApp instead.",
+                "We're writing to confirm your recent order placed on *Karukarjo.in*. Please review the details below 👇",
+                "📋 *Order Confirmation*\n──────────────────\n👤 Name      : *{name}*\n🆔 Order     : *{order_id}*\n💳 Amount   : *{amount}*\n📅 Date        : {order_date}\n📍 Address  : {address}\n──────────────────",
+                "🚚 *Estimated Delivery*\nYour order will arrive by *{delivery_date}* (15 days from order date).",
+                "⚠️ *Action Required*\nPlease check if your shipping address above is correct. If it is perfect, please reply *YES* to confirm & release your dispatch. If any correction is needed, please reply with the correct address.\n\n_Thank you for choosing Karukarjo.in!_ 🙏"
+            ]
+        },
+        {
+            "id": 5,
+            "name": "[5] BATCH: Missed Call + Single Order (Multiple Customers)",
+            "description": "Loop: missed-call single-order messages to multiple separate customers",
+            "dynamic": true,
+            "multiple": false,
+            "_multi_customer": true,
+            "_mode": "missed_call",
+            "placeholders": [],
+            "messages": []
+        },
+        {
+            "id": 6,
+            "name": "[6] BATCH: Direct Confirmation (Multiple Customers)",
+            "description": "Loop: direct single-order confirmations to multiple separate customers",
+            "dynamic": true,
+            "multiple": false,
+            "_multi_customer": true,
+            "_mode": "direct"
+        },
+        {
+            "id": 7,
+            "name": "[7] Review Collection (Single Customer)",
+            "description": "Send after delivery to collect customer reviews",
+            "dynamic": true,
+            "multiple": false,
+            "placeholders": [
+                {
+                    "key": "name",
+                    "label": "Customer Name",
+                    "example": "Rahul"
+                },
+                {
+                    "key": "order_id",
+                    "label": "Order ID",
+                    "example": "#789456"
+                }
+            ],
+            "messages": [
+                "Hi👋 *{name}*,\nThank you for shopping with KARUKARJO.IN! 💛",
+                "We’d love to hear your feedback on your recent order (*{order_id}*) — it helps us improve and serve you better.",
+                "As a thank you, enjoy 10% OFF your next purchase with the code *REVIEW10* 🎁\n\n📝 Please share your review here:\n👉 https://g.page/r/Cf7mQI3da46LEBM/review",
+                "✅ *Once you have submitted your review, please reply YES so we can confirm it.*",
+                "Happy Shopping,\nTeam KARUKARJO.IN\n🛍️ https://karukarjo.in/"
+            ]
+        },
+        {
+            "id": 8,
+            "name": "[8] BATCH: Review Collection (Multiple Customers)",
+            "description": "Loop: review collection messages to multiple separate customers",
+            "dynamic": true,
+            "multiple": false,
+            "_multi_customer": true,
+            "_mode": "review",
+            "placeholders": [],
+            "messages": []
+        }
+    ]
+}

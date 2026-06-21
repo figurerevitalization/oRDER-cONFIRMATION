@@ -1,0 +1,26 @@
+2026/06/19-15:32:21.610 144c Reusing MANIFEST E:\oRDER cONFIRMATION\whatsapp_session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-091621
+2026/06/19-15:32:21.612 144c Recovering log #96339
+2026/06/19-15:32:21.733 144c Reusing old log E:\oRDER cONFIRMATION\whatsapp_session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/096339.log 
+2026/06/19-15:32:27.467 5590 Level-0 table #96346: started
+2026/06/19-15:32:27.556 5590 Level-0 table #96346: 1141902 bytes OK
+2026/06/19-15:32:27.558 5590 Delete type=0 #96339
+2026/06/19-15:32:28.480 5590 Compacting 1@2 + 3@3 files
+2026/06/19-15:32:28.667 5590 Generated table #96347@2: 55210 keys, 2218026 bytes
+2026/06/19-15:32:28.812 5590 Generated table #96348@2: 18783 keys, 2185250 bytes
+2026/06/19-15:32:28.995 5590 Generated table #96349@2: 72370 keys, 2221367 bytes
+2026/06/19-15:32:28.998 5590 Generated table #96350@2: 448 keys, 8732 bytes
+2026/06/19-15:32:28.998 5590 Compacted 1@2 + 3@3 files => 6633375 bytes
+2026/06/19-15:32:29.000 5590 compacted to: files[ 0 0 0 4 0 0 0 ]
+2026/06/19-15:32:44.966 4c04 Level-0 table #96352: started
+2026/06/19-15:32:45.026 4c04 Level-0 table #96352: 1251367 bytes OK
+2026/06/19-15:32:45.029 4c04 Delete type=2 #96341
+2026/06/19-15:32:45.029 4c04 Delete type=2 #96342
+2026/06/19-15:32:45.029 4c04 Delete type=2 #96343
+2026/06/19-15:32:45.029 4c04 Delete type=0 #96345
+2026/06/19-15:32:45.029 4c04 Delete type=2 #96346
+2026/06/19-15:32:45.342 5590 Compacting 1@2 + 4@3 files
+2026/06/19-15:32:45.541 5590 Generated table #96353@2: 55431 keys, 2220154 bytes
+2026/06/19-15:32:45.673 5590 Generated table #96354@2: 18681 keys, 2186026 bytes
+2026/06/19-15:32:45.846 5590 Generated table #96355@2: 72418 keys, 2214221 bytes
+2026/06/19-15:32:45.846 5590 Compacted 1@2 + 4@3 files => 6620401 bytes
+2026/06/19-15:32:45.848 5590 compacted to: files[ 0 0 0 3 0 0 0 ]

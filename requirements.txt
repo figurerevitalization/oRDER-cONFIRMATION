@@ -1,0 +1,7 @@
+pywhatkit
+playwright
+fastapi
+uvicorn
+sse-starlette
+pydantic
+requests
