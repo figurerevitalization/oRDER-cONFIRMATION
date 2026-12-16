@@ -1,3 +1,9 @@
 debug_screenshots/
 server/debug_screenshots/
 .venv/
+__pycache__/
+*.pyc
+*.log
+build/
+dist/
+node_modules/
