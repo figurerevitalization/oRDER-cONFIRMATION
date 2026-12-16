@@ -7,3 +7,9 @@ __pycache__/
 build/
 dist/
 node_modules/
+browser_session/
+browser_session_bak/
+whatsapp_session/
+vc_redist.x64.exe
+webapp/lint-output.txt
+webapp/lint.json
